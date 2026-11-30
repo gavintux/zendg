@@ -1,5 +1,5 @@
 ---
-{"modification date":"2025-10-27","tage":null,"created":"2025-08-31T20:19:39.346+08:00","aliases":null,"status":["#🌱 "],"sourceType":"#📥/💬","topics":["知識管理"],"dg-publish":true,"permalink":"/02領域/知識管理/ZenLin知識整理術/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-05-28T15:32:54.576+08:00","dg-note-properties":{"modification date":"2025-10-27","tage":null,"created":"2025-08-31","aliases":null,"status":["#🌱 "],"sourceType":"#📥/💬","topics":["知識管理"]}}
+{"updated":"2026-11-28T10:38:43.784+08:00","tags":null,"created":"2025-08-31T20:19:39.346+08:00","aliases":null,"status":"🌱","source_type":"📥/💬","topics":["知識管理"],"dg-publish":true,"permalink":"/02領域/知識管理/ZenLin知識整理術/","dgPassFrontmatter":true,"noteIcon":"","dg-note-properties":{"updated":"2025-10-27","tags":null,"created":"2025-08-31","aliases":null,"status":"🌱","source_type":"📥/💬","topics":["知識管理"]}}
 ---
 
 

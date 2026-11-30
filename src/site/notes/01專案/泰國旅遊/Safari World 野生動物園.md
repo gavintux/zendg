@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Trips]]"],"start":"2027-02-07","end":"2027-02-07","loc":"Khlong Sam Wa, Bangkok, Thailand","coordinates":[13.8655,100.7044],"tags":["trips","attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/Safari World 野生動物園/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:39:07.483+08:00","updated":"2026-11-26T13:39:07.484+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-07","end":"2027-02-07","loc":"Khlong Sam Wa, Bangkok, Thailand","coordinates":[13.8655,100.7044],"tags":["trips","attraction","景點"]}}
+{"categories":["[[Trips]]"],"start":"2027-02-07","end":"2027-02-07","loc":"Khlong Sam Wa, Bangkok, Thailand","coordinates":[13.8655,100.7044],"tags":["attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/Safari World 野生動物園/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:39:07.483+08:00","updated":"2026-11-28T10:52:47.808+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-07","end":"2027-02-07","loc":"Khlong Sam Wa, Bangkok, Thailand","coordinates":[13.8655,100.7044],"tags":["attraction","景點"]}}
 ---
 
 

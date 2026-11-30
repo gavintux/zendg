@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Trips]]"],"start":"2027-02-03","end":"2027-02-03","loc":"Sukhumvit Road, Pattaya, Thailand","coordinates":null,"tags":["trips","attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/Panan Pattaya/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:37:36.394+08:00","updated":"2026-11-26T13:37:36.395+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-03","end":"2027-02-03","loc":"Sukhumvit Road, Pattaya, Thailand","coordinates":null,"tags":["trips","attraction","景點"]}}
+{"categories":["[[Trips]]"],"start":"2027-02-03","end":"2027-02-03","loc":"Sukhumvit Road, Pattaya, Thailand","coordinates":null,"tags":["attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/Panan Pattaya/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:37:36.394+08:00","updated":"2026-11-28T10:52:47.807+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-03","end":"2027-02-03","loc":"Sukhumvit Road, Pattaya, Thailand","coordinates":null,"tags":["attraction","景點"]}}
 ---
 
 

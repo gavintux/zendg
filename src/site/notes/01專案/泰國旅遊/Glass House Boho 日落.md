@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Trips]]"],"start":"2027-02-03","end":"2027-02-03","loc":"Na Jomtien, Pattaya, Thailand","coordinates":[12.8286,100.9087],"tags":["trips","attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/Glass House Boho 日落/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:37:33.795+08:00","updated":"2026-11-26T13:37:33.795+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-03","end":"2027-02-03","loc":"Na Jomtien, Pattaya, Thailand","coordinates":[12.8286,100.9087],"tags":["trips","attraction","景點"]}}
+{"categories":["[[Trips]]"],"start":"2027-02-03","end":"2027-02-03","loc":"Na Jomtien, Pattaya, Thailand","coordinates":[12.8286,100.9087],"tags":["attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/Glass House Boho 日落/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:37:33.795+08:00","updated":"2026-11-28T10:52:47.802+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-03","end":"2027-02-03","loc":"Na Jomtien, Pattaya, Thailand","coordinates":[12.8286,100.9087],"tags":["attraction","景點"]}}
 ---
 
 

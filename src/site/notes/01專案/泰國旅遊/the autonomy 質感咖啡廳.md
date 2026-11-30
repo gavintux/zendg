@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Trips]]"],"start":"2027-02-06","end":"2027-02-06","loc":"Vibhavadi Rangsit Road, Chatuchak, Bangkok, Thailand","coordinates":null,"tags":["trips","attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/the autonomy 質感咖啡廳/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:37:43.509+08:00","updated":"2026-11-26T13:37:43.509+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-06","end":"2027-02-06","loc":"Vibhavadi Rangsit Road, Chatuchak, Bangkok, Thailand","coordinates":null,"tags":["trips","attraction","景點"]}}
+{"categories":["[[Trips]]"],"start":"2027-02-06","end":"2027-02-06","loc":"Vibhavadi Rangsit Road, Chatuchak, Bangkok, Thailand","coordinates":null,"tags":["attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/the autonomy 質感咖啡廳/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:37:43.509+08:00","updated":"2026-11-28T10:52:47.814+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-06","end":"2027-02-06","loc":"Vibhavadi Rangsit Road, Chatuchak, Bangkok, Thailand","coordinates":null,"tags":["attraction","景點"]}}
 ---
 
 

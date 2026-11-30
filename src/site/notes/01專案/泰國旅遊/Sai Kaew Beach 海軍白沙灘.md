@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Trips]]"],"start":"2027-02-05","end":"2027-02-05","loc":"Sattahip, Chonburi, Thailand","coordinates":[12.7438,100.8403],"tags":["trips","attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/Sai Kaew Beach 海軍白沙灘/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:37:39.806+08:00","updated":"2026-11-26T13:37:39.806+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-05","end":"2027-02-05","loc":"Sattahip, Chonburi, Thailand","coordinates":[12.7438,100.8403],"tags":["trips","attraction","景點"]}}
+{"categories":["[[Trips]]"],"start":"2027-02-05","end":"2027-02-05","loc":"Sattahip, Chonburi, Thailand","coordinates":[12.7438,100.8403],"tags":["attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/Sai Kaew Beach 海軍白沙灘/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:37:39.806+08:00","updated":"2026-11-28T10:52:47.809+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-05","end":"2027-02-05","loc":"Sattahip, Chonburi, Thailand","coordinates":[12.7438,100.8403],"tags":["attraction","景點"]}}
 ---
 
 

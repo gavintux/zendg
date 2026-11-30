@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Trips]]"],"start":"2027-02-03","end":"2027-02-03","loc":"Jomtien Beach Road, Pattaya, Thailand","coordinates":[12.8898,100.8758],"tags":["trips","attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/Jomtien Night Market 中天夜市/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:37:35.154+08:00","updated":"2026-11-26T13:37:35.154+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-03","end":"2027-02-03","loc":"Jomtien Beach Road, Pattaya, Thailand","coordinates":[12.8898,100.8758],"tags":["trips","attraction","景點"]}}
+{"categories":["[[Trips]]"],"start":"2027-02-03","end":"2027-02-03","loc":"Jomtien Beach Road, Pattaya, Thailand","coordinates":[12.8898,100.8758],"tags":["attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/Jomtien Night Market 中天夜市/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:37:35.154+08:00","updated":"2026-11-28T10:52:47.805+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-03","end":"2027-02-03","loc":"Jomtien Beach Road, Pattaya, Thailand","coordinates":[12.8898,100.8758],"tags":["attraction","景點"]}}
 ---
 
 

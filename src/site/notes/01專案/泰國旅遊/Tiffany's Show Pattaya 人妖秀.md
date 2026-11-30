@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Trips]]"],"start":"2027-02-05","end":"2027-02-05","loc":"Pattaya Second Road, North Pattaya, Thailand","coordinates":[12.9482,100.8888],"tags":["trips","attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/Tiffany's Show Pattaya 人妖秀/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:37:41.900+08:00","updated":"2026-11-26T13:37:41.900+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-05","end":"2027-02-05","loc":"Pattaya Second Road, North Pattaya, Thailand","coordinates":[12.9482,100.8888],"tags":["trips","attraction","景點"]}}
+{"categories":["[[Trips]]"],"start":"2027-02-05","end":"2027-02-05","loc":"Pattaya Second Road, North Pattaya, Thailand","coordinates":[12.9482,100.8888],"tags":["attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/Tiffany's Show Pattaya 人妖秀/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:37:41.900+08:00","updated":"2026-11-28T10:52:47.811+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-05","end":"2027-02-05","loc":"Pattaya Second Road, North Pattaya, Thailand","coordinates":[12.9482,100.8888],"tags":["attraction","景點"]}}
 ---
 
 

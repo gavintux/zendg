@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Trips]]"],"start":"2027-02-08","end":"2027-02-08","loc":"Ratchadamri Road, Pathum Wan, Bangkok, Thailand","coordinates":[13.7469,100.5405],"tags":["trips","attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/Big C Ratchadamri/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:39:15.913+08:00","updated":"2026-11-26T13:39:15.913+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-08","end":"2027-02-08","loc":"Ratchadamri Road, Pathum Wan, Bangkok, Thailand","coordinates":[13.7469,100.5405],"tags":["trips","attraction","景點"]}}
+{"categories":["[[Trips]]"],"start":"2027-02-08","end":"2027-02-08","loc":"Ratchadamri Road, Pathum Wan, Bangkok, Thailand","coordinates":[13.7469,100.5405],"tags":["attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/Big C Ratchadamri/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:39:15.913+08:00","updated":"2026-11-28T10:52:47.799+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-08","end":"2027-02-08","loc":"Ratchadamri Road, Pathum Wan, Bangkok, Thailand","coordinates":[13.7469,100.5405],"tags":["attraction","景點"]}}
 ---
 
 

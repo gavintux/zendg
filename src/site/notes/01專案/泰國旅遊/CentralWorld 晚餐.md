@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Trips]]"],"start":"2027-02-07","end":"2027-02-07","loc":"Ratchadamri Road, Pathum Wan, Bangkok, Thailand","coordinates":[13.7466,100.5393],"tags":["trips","attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/CentralWorld 晚餐/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:39:11.668+08:00","updated":"2026-11-26T13:39:11.668+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-07","end":"2027-02-07","loc":"Ratchadamri Road, Pathum Wan, Bangkok, Thailand","coordinates":[13.7466,100.5393],"tags":["trips","attraction","景點"]}}
+{"categories":["[[Trips]]"],"start":"2027-02-07","end":"2027-02-07","loc":"Ratchadamri Road, Pathum Wan, Bangkok, Thailand","coordinates":[13.7466,100.5393],"tags":["attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/CentralWorld 晚餐/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:39:11.668+08:00","updated":"2026-11-28T10:52:47.801+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-07","end":"2027-02-07","loc":"Ratchadamri Road, Pathum Wan, Bangkok, Thailand","coordinates":[13.7466,100.5393],"tags":["attraction","景點"]}}
 ---
 
 

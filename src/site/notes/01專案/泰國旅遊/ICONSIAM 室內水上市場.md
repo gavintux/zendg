@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Trips]]"],"start":"2027-02-08","end":"2027-02-08","loc":"Charoen Nakhon Road, Khlong San, Bangkok, Thailand","coordinates":[13.7267,100.5105],"tags":["trips","attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/ICONSIAM 室內水上市場/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:39:13.068+08:00","updated":"2026-11-26T13:39:13.068+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-08","end":"2027-02-08","loc":"Charoen Nakhon Road, Khlong San, Bangkok, Thailand","coordinates":[13.7267,100.5105],"tags":["trips","attraction","景點"]}}
+{"categories":["[[Trips]]"],"start":"2027-02-08","end":"2027-02-08","loc":"Charoen Nakhon Road, Khlong San, Bangkok, Thailand","coordinates":[13.7267,100.5105],"tags":["attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/ICONSIAM 室內水上市場/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:39:13.068+08:00","updated":"2026-11-28T10:52:47.803+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-08","end":"2027-02-08","loc":"Charoen Nakhon Road, Khlong San, Bangkok, Thailand","coordinates":[13.7267,100.5105],"tags":["attraction","景點"]}}
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Trips]]"],"start":"2027-02-07","end":"2027-02-07","loc":"Siam Square Soi 3, Pathum Wan, Bangkok, Thailand","coordinates":[13.7448,100.5335],"tags":["trips","attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/True Alpha Hub/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:39:11.020+08:00","updated":"2026-11-26T13:39:11.020+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-07","end":"2027-02-07","loc":"Siam Square Soi 3, Pathum Wan, Bangkok, Thailand","coordinates":[13.7448,100.5335],"tags":["trips","attraction","景點"]}}
+{"categories":["[[Trips]]"],"start":"2027-02-07","end":"2027-02-07","loc":"Siam Square Soi 3, Pathum Wan, Bangkok, Thailand","coordinates":[13.7448,100.5335],"tags":["attraction","景點"],"dg-publish":true,"permalink":"/01專案/泰國旅遊/True Alpha Hub/","dgPassFrontmatter":true,"noteIcon":"","created":"2026-11-26T13:39:11.020+08:00","updated":"2026-11-28T10:52:47.813+08:00","dg-note-properties":{"categories":["[[Categories/Trips]]"],"start":"2027-02-07","end":"2027-02-07","loc":"Siam Square Soi 3, Pathum Wan, Bangkok, Thailand","coordinates":[13.7448,100.5335],"tags":["attraction","景點"]}}
 ---
 
 
