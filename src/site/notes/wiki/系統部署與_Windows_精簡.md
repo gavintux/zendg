@@ -1,5 +1,5 @@
 ---
-{"categories":"wiki","tags":["wiki","wiki/devops","wiki/sysadmin"],"status":"🌱","sourceType":"📥/✨","created":"2026-07-15T19:59:40.380+08:00","sources":["[[Clippings/GitHub 熱門開源神器！Winhance 一鍵安全精簡 Windows 11 臃腫預裝軟體與後台追蹤.md]]","[[Clippings/How to install Coolify Cloud on a server in Clouding.md]]"],"dg-publish":true,"permalink":"/wiki/系統部署與_Windows_精簡/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-11-26T16:18:11.085+08:00","dg-note-properties":{"categories":"wiki","tags":["wiki","wiki/devops","wiki/sysadmin"],"status":"🌱","sourceType":"📥/✨","created":"2026-07-15","sources":["[[Clippings/GitHub 熱門開源神器！Winhance 一鍵安全精簡 Windows 11 臃腫預裝軟體與後台追蹤]]","[[Clippings/How to install Coolify Cloud on a server in Clouding]]"]}}
+{"categories":["[[Wiki]]"],"tags":["wiki","wiki/devops","wiki/sysadmin"],"status":"🌱","source_type":"📥/✨","created":"2026-07-15T19:59:40.380+08:00","sources":["[[Clippings/GitHub 熱門開源神器！Winhance 一鍵安全精簡 Windows 11 臃腫預裝軟體與後台追蹤.md]]","[[Clippings/How to install Coolify Cloud on a server in Clouding.md]]"],"dg-publish":true,"permalink":"/wiki/系統部署與_Windows_精簡/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-11-28T10:15:08.129+08:00","dg-note-properties":{"categories":["[[Categories/Wiki]]"],"tags":["wiki","wiki/devops","wiki/sysadmin"],"status":"🌱","source_type":"📥/✨","created":"2026-07-15","sources":["[[Clippings/GitHub 熱門開源神器！Winhance 一鍵安全精簡 Windows 11 臃腫預裝軟體與後台追蹤]]","[[Clippings/How to install Coolify Cloud on a server in Clouding]]"]}}
 ---
 
 
@@ -26,3 +26,4 @@ Coolify 是一個強大的開源、自我託管的 Heroku / Netlify 替代方案
 
 ## 相關頁面
 * [[wiki/Obsidian_高效工作流\|Obsidian_高效工作流]]
+* [[wiki/Google_Antigravity_CLI_設定指南\|Google_Antigravity_CLI_設定指南]]

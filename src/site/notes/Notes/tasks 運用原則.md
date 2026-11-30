@@ -1,5 +1,5 @@
 ---
-{"created":"2025-11-03T10:23:55.284+08:00","aliases":null,"status":"#🌱","sourceType":"#📥/📖","author":["Perplexity AI"],"topics":["知識管理"],"categories":["Thinking"],"tags":["references"],"dg-publish":true,"permalink":"/Notes/tasks 運用原則/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-06-06T22:50:08.173+08:00","dg-note-properties":{"created":"2025-11-03","aliases":null,"status":"#🌱","sourceType":"#📥/📖","author":["Perplexity AI"],"topics":["知識管理"],"categories":["Thinking"],"tags":["references"]}}
+{"created":"2025-11-03T10:23:55.284+08:00","aliases":null,"status":"🌱","source_type":"📥/📖","author":["Perplexity AI"],"topics":["知識管理"],"categories":["[[Notes]]"],"tags":["references"],"dg-publish":true,"permalink":"/Notes/tasks 運用原則/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-11-28T10:52:49.042+08:00","dg-note-properties":{"created":"2025-11-03","aliases":null,"status":"🌱","source_type":"📥/📖","author":["Perplexity AI"],"topics":["知識管理"],"categories":["[[Categories/Notes]]"],"tags":["references"]}}
 ---
 
 

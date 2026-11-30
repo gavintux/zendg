@@ -1,11 +1,11 @@
 ---
-{"categories":"wiki","tags":["wiki","wiki/tech","wiki/education"],"status":"🌞","sourceType":"📥/✨","created":"2026-07-15T19:59:30.236+08:00","updated":"2026-11-26T16:17:56.436+08:00","sources":["[[raw/Agent Skills與學生學習歷程的蒸餾問題探討.md]]","[[Clippings/輝達不再是單純科技公司！黃仁勳：新定位為AI基礎架構公司.md]]","[[raw/AI 害大腦太偷懶、欠下龐大的「認知債務」？MIT 研究：人類將付出這些代價.md]]","[[raw/AI 很聰明，為什麼還不能幫我們把工作做完？AI的3大核心限制經理人.md]]","[[raw/說話，是最有效的思考訓練經理人.md]]","[[Clippings/Z 世代習慣打字、40% 嘆 「手寫好難」！專家揭書寫能力退化的隱憂經理人.md]]","[[Clippings/Agent Skills是什麼？從業界知識蒸餾趨勢到學生學習歷程課題｜翻轉教育.md]]","[[Clippings/Antigravity + 微軟 Markitdown Skill + Karpaty LLM Wiki 測試知識管理.md]]","[[Clippings/用 LLM wiki 將本地知識導入Agent系統，以提升其專業性與實務可用性.md]]","[[Clippings/國外瘋傳的 AI 筆記工作流！LLM Wiki 讓你的 Obsidian 筆記升級成能自我進化的第二大腦！.md]]"],"dg-publish":true,"permalink":"/wiki/AI_與學習科技/","dgPassFrontmatter":true,"noteIcon":"","dg-note-properties":{"categories":"wiki","tags":["wiki","wiki/tech","wiki/education"],"status":"🌞","sourceType":"📥/✨","created":"2026-07-15","updated":"2026-09-24","sources":["[[raw/Agent Skills與學生學習歷程的蒸餾問題探討]]","[[Clippings/輝達不再是單純科技公司！黃仁勳：新定位為AI基礎架構公司]]","[[raw/AI 害大腦太偷懶、欠下龐大的「認知債務」？MIT 研究：人類將付出這些代價]]","[[raw/AI 很聰明，為什麼還不能幫我們把工作做完？AI的3大核心限制經理人]]","[[raw/說話，是最有效的思考訓練經理人]]","[[Clippings/Z 世代習慣打字、40% 嘆 「手寫好難」！專家揭書寫能力退化的隱憂經理人]]","[[Clippings/Agent Skills是什麼？從業界知識蒸餾趨勢到學生學習歷程課題｜翻轉教育]]","[[Clippings/Antigravity + 微軟 Markitdown Skill + Karpaty LLM Wiki 測試知識管理]]","[[Clippings/用 LLM wiki 將本地知識導入Agent系統，以提升其專業性與實務可用性]]","[[Clippings/國外瘋傳的 AI 筆記工作流！LLM Wiki 讓你的 Obsidian 筆記升級成能自我進化的第二大腦！]]"]}}
+{"categories":["[[Wiki]]"],"tags":["wiki","wiki/tech","wiki/education"],"status":"🌲","source_type":"📥/✨","created":"2026-07-15T19:59:30.236+08:00","updated":"2026-11-28T16:03:00.347+08:00","sources":["[[raw/Agent Skills與學生學習歷程的蒸餾問題探討.md]]","[[Clippings/輝達不再是單純科技公司！黃仁勳：新定位為AI基礎架構公司.md]]","[[raw/AI 害大腦太偷懶、欠下龐大的「認知債務」？MIT 研究：人類將付出這些代價.md]]","[[raw/AI 很聰明，為什麼還不能幫我們把工作做完？AI的3大核心限制經理人.md]]","[[raw/說話，是最有效的思考訓練經理人.md]]","[[Clippings/Z 世代習慣打字、40% 嘆 「手寫好難」！專家揭書寫能力退化的隱憂經理人.md]]","[[Clippings/Agent Skills是什麼？從業界知識蒸餾趨勢到學生學習歷程課題｜翻轉教育.md]]","[[Clippings/Antigravity + 微軟 Markitdown Skill + Karpaty LLM Wiki 測試知識管理.md]]","[[Clippings/用 LLM wiki 將本地知識導入Agent系統，以提升其專業性與實務可用性.md]]","[[Clippings/國外瘋傳的 AI 筆記工作流！LLM Wiki 讓你的 Obsidian 筆記升級成能自我進化的第二大腦！.md]]","[[Clippings/經典老字「human」成劍橋年度字，比爾蓋茲：AI讓我們更努力思考，身為人的意義經理人.md]]"],"dg-publish":true,"permalink":"/wiki/AI_與學習科技/","dgPassFrontmatter":true,"noteIcon":"","dg-note-properties":{"categories":["[[Categories/Wiki]]"],"tags":["wiki","wiki/tech","wiki/education"],"status":"🌲","source_type":"📥/✨","created":"2026-07-15","updated":"2026-11-28","sources":["[[raw/Agent Skills與學生學習歷程的蒸餾問題探討]]","[[Clippings/輝達不再是單純科技公司！黃仁勳：新定位為AI基礎架構公司]]","[[raw/AI 害大腦太偷懶、欠下龐大的「認知債務」？MIT 研究：人類將付出這些代價]]","[[raw/AI 很聰明，為什麼還不能幫我們把工作做完？AI的3大核心限制經理人]]","[[raw/說話，是最有效的思考訓練經理人]]","[[Clippings/Z 世代習慣打字、40% 嘆 「手寫好難」！專家揭書寫能力退化的隱憂經理人]]","[[Clippings/Agent Skills是什麼？從業界知識蒸餾趨勢到學生學習歷程課題｜翻轉教育]]","[[Clippings/Antigravity + 微軟 Markitdown Skill + Karpaty LLM Wiki 測試知識管理]]","[[Clippings/用 LLM wiki 將本地知識導入Agent系統，以提升其專業性與實務可用性]]","[[Clippings/國外瘋傳的 AI 筆記工作流！LLM Wiki 讓你的 Obsidian 筆記升級成能自我進化的第二大腦！]]","[[Clippings/經典老字「human」成劍橋年度字，比爾蓋茲：AI讓我們更努力思考，身為人的意義經理人]]"]}}
 ---
 
 
 # AI 與學習科技
 
-本頁面探討生成式 AI 的架構演進、限制，以及 AI 時代下的「教育學習歷程」與「大腦認知發展」變革。主要結合業界將隱性知識蒸餾為 Agent Skills 的趨勢，對照台灣高中生「學習歷程檔案」的省思，並納入麻省理工學院（MIT）與 METR 關於「認知債務」與「AI 核心限制」的最新研究，深入探討教育現場中「代理（Agency）」與「外包（Outsourcing）」的本質差異與引導策略。
+本頁面探討生成式 AI 的架構演進、限制，以及 AI 時代下的「教育學習歷程」、「大腦認知發展」與「人的主體價值重塑」。主要結合業界將隱性知識蒸餾為 Agent Skills 的趨勢，對照台灣高中生「學習歷程檔案」的省思，納入麻省理工學院（MIT）與 METR 關於「認知債務」與「AI 核心限制」的最新研究，並結合 2026 年劍橋年度字「human」所反映的人機界線辯證，探討在高度介入的 AI 環境中如何區辨「代理（Agency）」與「外包（Outsourcing）」，守住身為人的思考主導權。
 
 ---
 
@@ -132,13 +132,43 @@ MIT 團隊建議，應有意識地安排 AI 介入的時機點，避免前期思
 
 ---
 
+## 10. 人機界線重劃與「身為人的意義」（2026 劍橋年度字省思）
+
+當 AI 生成內容席捲日常創作與溝通，人們對技術的焦慮正從「AI 會不會犯錯」轉向「**把思考與創造力外包後，人還剩下什麼**」。英國劍橋字典 (Cambridge Dictionary) 選定一個自 1450 年代沿用至今的老字——**`human`（人）**——作為 **2026 年度代表字**，正是對這個核心命題的集體回應。
+
+### 10.1 從「幻覺」到「人」：2023–2026 年度代表字的時代軌跡
+劍橋字典對 `human` 的傳統定義為「具有人的特質、缺點與情感，有別於神、動物或機器」；到了 2026 年，定義末尾的「機器」躍升為主角。詞典編纂者柯林・麥金塔許 (Colin McIntosh) 指出，複合詞如 `human-written`、`human-generated`、`human-made` 與 `human author` 查詢量激增，使 `human` 多了一層「**由人類親手完成、而非 AI 生成**」的新時代涵義。對照近年各權威字典選字，清晰勾勒出人機關係的演變：
+
+| 年份 | 劍橋字典年度字 | 核心涵義與社會心理 | 同代其他字典指標詞 |
+| :--- | :--- | :--- | :--- |
+| **2023** | **`hallucinate`（產生幻覺）** | 焦點在 AI 捏造事實的技術缺陷，人們剛開始看見機器會犯錯 | 柯林斯字典：**`AI`** |
+| **2024** | **`manifest`（願景成真）** | 注意力短暫回歸個人內在心態與顯化 | — |
+| **2025** | **`parasocial`（擬社交互動）** | 單向情感依附從真人名人擴散至 AI 聊天機器人 | 韋氏字典：**`slop`**（AI 低品質垃圾內容） |
+| **2026** | **`human`（人）** | 在 `AI slop` 氾濫後渴望「人的溫度 (`the human touch`)」，回頭重新定義人之所以為人 | 柯林斯字典：**`mogging`**（把別人比下去）；新詞名單收錄 **`P(doom)`**（AI 毀滅文明機率） |
+
+### 10.2 「人類創作」標章運動與人機優化的雙重悖論
+* **「人做的」需要像有機食品般貼標籤**：過去不言自明的作者身分，如今必須刻意聲明。美國作家協會 (Authors Guild) 推出 **「人類創作 (`Human Authored`)」** 標章（獲學者瑪莉・畢爾德等人支持），美聯社在新聞末加註「本文由人類撰寫」；《極限返航》作者安迪・威爾 (Andy Weir) 亦感慨自己可能是「最後一代完全由人類寫作的作家」。史嘉蕾・喬韓森、凱特・布蘭琪、怪奇比莉與強納森・法蘭岑等創作者亦公開反對未經授權以人類作品訓練大型語言模型。
+* **`agent` 落選與 `humanmaxxing` 的自我物化諷刺**：2026 年落選的入圍字包含形容自主決策 AI 系統的 **`agent`**——與 **`human`** 剛好形成「機器替人做事 vs. 人回頭確認自己是誰」的鮮明對照。然而劍橋新收錄的 **`aura farming`**（刻意展現個人魅力）、**`looksmaxxing`**（極致優化外表）與 **`humanmaxxing`**（以高強度訓練、補充品甚至實驗性介入最佳化健康與壽命），卻也揭露了當代矛盾：**人類一面強調「人做的」比機器珍貴，一面卻套用最佳化機器的邏輯在改造自己**。
+
+### 10.3 「選擇人類」：不可外包的核心價值與倫理責任
+面對人機界線日益模糊，多位科技領袖、倫理學者與精神領袖紛紛發出呼籲（與本頁第 7 節「代理 vs. 外包」及 [[wiki/人類能動性與自我調節\|人類能動性與自我調節]] 相互呼應）：
+* **傑佛瑞・辛頓 (Geoffrey Hinton，AI 教父)**：警告人類正在創造「外星生物」，直言「我願意自私一點，**選擇人類**」。
+* **教宗良十四世 (Pope Leo XIV)**：在《*Magnifica Humanitas*》中警示新型態的**「去人性化 (Dehumanization)」**，指出守護深刻的人性是當代「迫切的責任」。
+* **比爾・蓋茲 (Bill Gates)**：主張諸如「照護 (Caregiving)」等需要真實共情與陪伴的領域屬於**「保留給人類的工作 (Jobs reserved for humans)」**，不應交給機器；AI 反而迫使人們更努力思考身為人的意義。
+* **瑞秋・亞當斯 (Rachel Adams，劍橋 AI 治理與人權研究者)**：提醒 AI 是對人類文明的深刻考驗——它既可能協助解決問題，也可能加深既有的社會不平等；究竟哪些事仍要由人來做、哪些價值仍要由人來守，最終仍得由人類自己決定。
+
+---
+
 ## 相關頁面
 * [[wiki/LLM_Wiki_知識庫架構\|LLM_Wiki_知識庫架構]]
+* [[wiki/Google_Antigravity_CLI_設定指南\|Google_Antigravity_CLI_設定指南]]
 * [[wiki/教育部數位學習指引\|教育部數位學習指引]]
 * [[wiki/數位教學與學習\|數位教學與學習]]
 * [[wiki/家庭數位學習與親職陪伴\|家庭數位學習與親職陪伴]]
 * [[wiki/校長數位學習領導\|校長數位學習領導]]
 * [[wiki/人類能動性與自我調節\|人類能動性與自我調節]]
+* [[wiki/阿德勒個體心理學\|阿德勒個體心理學]]
+* [[wiki/Hygge_丹麥幸福生活哲學\|Hygge_丹麥幸福生活哲學]]
 * [[wiki/易經與人工智慧的抽象動力學\|易經與人工智慧的抽象動力學]]
 * [[wiki/量子計算與多世界詮釋\|量子計算與多世界詮釋]]
 * [[wiki/意識科學與量子觀測之辨\|意識科學與量子觀測之辨]]

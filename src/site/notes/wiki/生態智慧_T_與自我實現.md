@@ -1,5 +1,5 @@
 ---
-{"categories":"wiki","tags":["wiki","wiki/ecology","wiki/philosophy"],"status":"🌞","sourceType":"📥/✨","created":"2026-07-15T20:54:43.239+08:00","updated":"2026-11-26T16:18:46.748+08:00","sources":["[[raw/Naess 深層生態學研究-論文.pdf]]","[[raw/Naess 深層生態學研究-論文.md]]"],"dg-publish":true,"permalink":"/wiki/生態智慧_T_與自我實現/","dgPassFrontmatter":true,"noteIcon":"","dg-note-properties":{"categories":"wiki","tags":["wiki","wiki/ecology","wiki/philosophy"],"status":"🌞","sourceType":"📥/✨","created":"2026-07-15","updated":"2026-07-15","sources":["[[raw/Naess 深層生態學研究-論文.pdf]]","[[raw/Naess 深層生態學研究-論文]]"]}}
+{"categories":["[[Wiki]]"],"tags":["wiki","wiki/ecology","wiki/philosophy"],"status":"🌲","source_type":"📥/✨","created":"2026-07-15T20:54:43.239+08:00","updated":"2026-11-28T10:15:08.129+08:00","sources":["[[raw/Naess 深層生態學研究-論文.pdf]]","[[raw/Naess 深層生態學研究-論文.md]]"],"dg-publish":true,"permalink":"/wiki/生態智慧_T_與自我實現/","dgPassFrontmatter":true,"noteIcon":"","dg-note-properties":{"categories":["[[Categories/Wiki]]"],"tags":["wiki","wiki/ecology","wiki/philosophy"],"status":"🌲","source_type":"📥/✨","created":"2026-07-15","updated":"2026-07-15","sources":["[[raw/Naess 深層生態學研究-論文.pdf]]","[[raw/Naess 深層生態學研究-論文]]"]}}
 ---
 
 

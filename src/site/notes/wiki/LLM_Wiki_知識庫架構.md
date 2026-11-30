@@ -1,5 +1,5 @@
 ---
-{"categories":"wiki","tags":["wiki","wiki/ai","wiki/pkm","wiki/obsidian"],"status":"🌞","sourceType":"📥/✨","created":"2026-09-24T14:09:15.239+08:00","updated":"2026-11-26T16:18:00.313+08:00","sources":["[[Clippings/Antigravity + 微軟 Markitdown Skill + Karpaty LLM Wiki 測試知識管理.md]]","[[Clippings/Antigravity 實做 Karpathy LLM Wiki.md]]","[[Clippings/用 LLM wiki 將本地知識導入Agent系統，以提升其專業性與實務可用性.md]]","[[Clippings/國外瘋傳的 AI 筆記工作流！LLM Wiki 讓你的 Obsidian 筆記升級成能自我進化的第二大腦！.md]]"],"dg-publish":true,"permalink":"/wiki/LLM_Wiki_知識庫架構/","dgPassFrontmatter":true,"noteIcon":"","dg-note-properties":{"categories":"wiki","tags":["wiki","wiki/ai","wiki/pkm","wiki/obsidian"],"status":"🌞","sourceType":"📥/✨","created":"2026-09-24","updated":"2026-11-23","sources":["[[Clippings/Antigravity + 微軟 Markitdown Skill + Karpaty LLM Wiki 測試知識管理]]","[[Clippings/Antigravity 實做 Karpathy LLM Wiki]]","[[Clippings/用 LLM wiki 將本地知識導入Agent系統，以提升其專業性與實務可用性]]","[[Clippings/國外瘋傳的 AI 筆記工作流！LLM Wiki 讓你的 Obsidian 筆記升級成能自我進化的第二大腦！]]"]}}
+{"categories":["[[Wiki]]"],"tags":["wiki","wiki/ai","wiki/pkm","wiki/obsidian"],"status":"🌲","source_type":"📥/✨","created":"2026-09-24T14:09:15.239+08:00","updated":"2026-11-28T10:15:08.121+08:00","sources":["[[Clippings/Antigravity + 微軟 Markitdown Skill + Karpaty LLM Wiki 測試知識管理.md]]","[[Clippings/Antigravity 實做 Karpathy LLM Wiki.md]]","[[Clippings/用 LLM wiki 將本地知識導入Agent系統，以提升其專業性與實務可用性.md]]","[[Clippings/國外瘋傳的 AI 筆記工作流！LLM Wiki 讓你的 Obsidian 筆記升級成能自我進化的第二大腦！.md]]"],"dg-publish":true,"permalink":"/wiki/LLM_Wiki_知識庫架構/","dgPassFrontmatter":true,"noteIcon":"","dg-note-properties":{"categories":["[[Categories/Wiki]]"],"tags":["wiki","wiki/ai","wiki/pkm","wiki/obsidian"],"status":"🌲","source_type":"📥/✨","created":"2026-09-24","updated":"2026-11-23","sources":["[[Clippings/Antigravity + 微軟 Markitdown Skill + Karpaty LLM Wiki 測試知識管理]]","[[Clippings/Antigravity 實做 Karpathy LLM Wiki]]","[[Clippings/用 LLM wiki 將本地知識導入Agent系統，以提升其專業性與實務可用性]]","[[Clippings/國外瘋傳的 AI 筆記工作流！LLM Wiki 讓你的 Obsidian 筆記升級成能自我進化的第二大腦！]]"]}}
 ---
 
 
@@ -148,6 +148,7 @@ flowchart LR
 ---
 
 ## 相關頁面
+* [[wiki/Google_Antigravity_CLI_設定指南\|Google_Antigravity_CLI_設定指南]]
 * [[wiki/Obsidian_高效工作流\|Obsidian_高效工作流]]
 * [[wiki/AI_與學習科技\|AI_與學習科技]]
 * [[Notes/Andrej Karpathy\|Andrej Karpathy]]
