@@ -7,7 +7,9 @@
 ```base
 filters:
   and:
-    - file.tags.contains("yi")
+    - or:
+        - file.tags.contains("yi")
+        - file.tags.contains("yi/study")
     - '!file.name.containsAny("Template")'
 views:
   - type: table
@@ -18,12 +20,8 @@ views:
       - created
       - tags
     sort:
-      - property: tags
-        direction: ASC
-      - property: tage
-        direction: ASC
-      - property: file.tags
-        direction: ASC
+      - property: created
+        direction: DESC
     columnSize:
       file.name: 405
       note.created: 149

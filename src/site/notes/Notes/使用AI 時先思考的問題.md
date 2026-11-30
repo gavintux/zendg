@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"created":"2026-06-21T10:15:27.016+08:00","categories":["AI"],"tags":["system-thinking"],"notesStatus":["🌱"],"SourceURL":"https://www.facebook.com/faber0205","permalink":"/Notes/使用AI 時先思考的問題/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-06-21T14:21:33.172+08:00","dg-note-properties":{"created":"2026-06-21","categories":["AI"],"tags":["system-thinking"],"notesStatus":["🌱"],"SourceURL":"https://www.facebook.com/faber0205"}}
+{"dg-publish":true,"created":"2026-06-21T10:15:27.016+08:00","categories":["[[Notes]]"],"tags":["system-thinking"],"status":"🌱","source":"https://www.facebook.com/faber0205","topics":["[[AI]]"],"permalink":"/Notes/使用AI 時先思考的問題/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-11-28T10:52:49.052+08:00","dg-note-properties":{"created":"2026-06-21","categories":["[[Categories/Notes]]"],"tags":["system-thinking"],"status":"🌱","source":"https://www.facebook.com/faber0205","topics":["[[AI]]"]}}
 ---
 
 

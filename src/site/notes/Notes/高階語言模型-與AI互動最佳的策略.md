@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"created":"2026-06-21T09:38:44.754+08:00","categories":["AI"],"tags":["system-thinking"],"notesStatus":["🌱"],"SourceURL":"https://www.facebook.com/faber0205","permalink":"/Notes/高階語言模型-與AI互動最佳的策略/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-06-21T14:30:27.218+08:00","dg-note-properties":{"created":"2026-06-21","categories":["AI"],"tags":["system-thinking"],"notesStatus":["🌱"],"SourceURL":"https://www.facebook.com/faber0205"}}
+{"dg-publish":true,"created":"2026-06-21T09:38:44.754+08:00","categories":["[[Notes]]"],"tags":["system-thinking"],"status":"🌱","source":"https://www.facebook.com/faber0205","topics":["[[AI]]"],"permalink":"/Notes/高階語言模型-與AI互動最佳的策略/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-11-28T10:52:49.359+08:00","dg-note-properties":{"created":"2026-06-21","categories":["[[Categories/Notes]]"],"tags":["system-thinking"],"status":"🌱","source":"https://www.facebook.com/faber0205","topics":["[[AI]]"]}}
 ---
 
 
