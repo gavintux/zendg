@@ -4,17 +4,7 @@
 
 
 遊戲化大師周郁凱在研究了市場上各大好玩的遊戲後，結合遊戲設計理論、動機心理學和行為經濟學，統整出這些受歡迎的遊戲是源於八種核心驅動力（Core Drive），提出[八角分析法的理論架構（Octalysis）](http://yukaichou.com/gamification-examples/what-is-gamification/)在經過模型不斷經調整和修正後，他相信人們所做的每件事情都可以從這八個動機裡面找到驅使他們採取行動的原因。
-1. 
-<div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/02領域/遊戲化/使命感與上天的旨意/" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
-
-
-
-
-
-當一個玩家認為他在做一件很偉大的事情，或他被「選中」做某些事情。典型會出現的情形是，玩家投入很多時間在維持論壇或幫助整個社群的運作，像是維基百科、PTT、Reddit。而當玩家有著「新手玩家的好運」（Beginner’s Luck）時，也會啟動這個機制，人們相信比起其他的玩家，他更有天賦，或是相信他們很幸運就在遊戲的一開始抓到訣竅，是命中註定要來破關的玩家。
-
-</div></div>
-（Epic meaning & calling）
+1. ![[使命感與上天的旨意\|使命感與上天的旨意]]（Epic meaning & calling）
 2. 
 <div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/02領域/遊戲化/發展與成就感/" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
 
@@ -93,9 +83,9 @@
 
 </div></div>
 （Loss & Avoidance）**
-![八角分析.png](/img/user/Attachment/%E5%85%AB%E8%A7%92%E5%88%86%E6%9E%90.png)
+![[八角分析.png\|八角分析.png]]
 
-![遊戲化分析.png](/img/user/Attachment/%E9%81%8A%E6%88%B2%E5%8C%96%E5%88%86%E6%9E%90.png)
+![[遊戲化分析.png\|遊戲化分析.png]]
 
 
 
