@@ -1,5 +1,5 @@
 ---
-{"created":"2026-11-20T22:05:14.014+08:00","categories":["[[Apps]]"],"tags":["obsidian","skills","Prompt"],"dg-publish":true,"permalink":"/Notes/obsidian必備skill prompt 實例/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-11-28T10:52:49.032+08:00","dg-note-properties":{"created":"2026-11-20","categories":["[[Apps]]"],"tags":["obsidian","skills","Prompt"]}}
+{"created":"2026-11-20T22:05:14.014+08:00","categories":["[[Apps]]"],"tags":["obsidian","skills","Prompt"],"dg-publish":true,"permalink":"/Notes/obsidian必備skill prompt 實例/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-11-28T10:52:49.032+08:00","dg-note-properties":{"created":"2026-11-20","categories":["[[Notes/Apps]]"],"tags":["obsidian","skills","Prompt"]}}
 ---
 
 根據影片《[如何為 Obsidian 配置 AI Agent？9 個必備 Skill 詳解與安裝指南](http://www.youtube.com/watch?v=ivApMNUlmWg)》中介紹的核心工具與應用場景，以下為這 9 個 Skill 的具體 Prompt 呼叫與指令實例：

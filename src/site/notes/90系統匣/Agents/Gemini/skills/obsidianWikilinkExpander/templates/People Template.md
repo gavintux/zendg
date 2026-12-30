@@ -1,5 +1,5 @@
 ---
-{"categories":["[[People]]"],"tags":[],"birthday":null,"org":[],"created":"2026-06-21T20:16:52.465+08:00","dg-publish":true,"permalink":"/90系統匣/Agents/Gemini/skills/obsidianWikilinkExpander/templates/People Template/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-11-28T10:52:48.250+08:00","dg-note-properties":{"categories":["[[Categories/People]]"],"tags":[],"birthday":null,"org":[],"created":{"{ date }":null}}}
+{"categories":["[[People]]"],"tags":[],"birthday":null,"org":[],"created":"2026-06-21T20:16:52.465+08:00","dg-publish":true,"permalink":"/90系統匣/Agents/Gemini/skills/obsidianWikilinkExpander/templates/People Template/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-11-28T10:52:48.250+08:00","dg-note-properties":{"categories":["[[People]]"],"tags":[],"birthday":null,"org":[],"created":{"{ date }":null}}}
 ---
 
 ## Meetings
