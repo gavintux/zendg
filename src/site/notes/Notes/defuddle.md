@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"created":"2026-11-29T13:16:49.926+08:00","categories":["[[Notes]]"],"tags":["obsidian","skills"],"status":"🌱","source":"[[Obsidian必備skills]]","permalink":"/Notes/defuddle/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-11-29T13:16:49.926+08:00","dg-note-properties":{"created":"2026-11-29","categories":["[[Categories/Notes]]"],"tags":["obsidian","skills"],"status":"🌱","source":"[[Notes/Obsidian必備skills]]"}}
+{"dg-publish":true,"created":"2026-11-29T13:16:49.926+08:00","categories":["AI "],"tags":["obsidian","skills"],"status":"🌱","source":"[[Obsidian必備skills]]","permalink":"/Notes/defuddle/","dgPassFrontmatter":true,"noteIcon":"","updated":"2026-12-08T09:13:57.030+08:00","dg-note-properties":{"created":"2026-11-29","categories":["AI "],"tags":["obsidian","skills"],"status":"🌱","source":"[[Notes/Obsidian必備skills]]"}}
 ---
 
 
